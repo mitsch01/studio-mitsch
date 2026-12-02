@@ -33,6 +33,7 @@
     "react-dom": "^19.2.7",
     "react-email": "^6.6.5",
     "resend": "^6.14.0",
+    "sanity": "6.2.0",
     "stripe": "^22.3.0",
     "swiper": "^14.0.1",
     "tone": "^15.0.4"
